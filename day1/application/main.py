@@ -1,4 +1,3 @@
-from student import Student
 from student_manager import StudentManager
 from storage import load_students, save_students
 
